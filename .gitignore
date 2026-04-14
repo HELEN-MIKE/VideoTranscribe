@@ -1,0 +1,59 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# 模型文件（按需下载，不提交）
+.videotranscribe/
+resources/models/
+*.pt
+*.bin
+*.onnx
+models--*/
+
+# 用户数据（配置、日志、临时文件）
+*.log
+.videotranscribe/
+
+# 测试覆盖率
+htmlcov/
+.coverage
+.pytest_cache/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+
+# 临时文件
+tmp/
+temp/
+.cache/
+download_model.sh
